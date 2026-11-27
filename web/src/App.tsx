@@ -585,20 +585,13 @@ export default function App() {
         pickAdmin1(country, admin1); // state updates batch; the later camera move wins
       },
     });
-    return lang === "tr"
-      ? [
-          regionDemo("Diyarbakır sıcaklık", "TUR", "TR-21", "T2M"),
-          regionDemo("Konya toprak nemi", "TUR", "TR-42", "GWETROOT"),
-          regionDemo("Asvan sıcaklık", "EGY", "EG-ASN", "T2M"),
-          regionDemo("Amazonas yağış", "BRA", "BR-AM", "PRECTOT"),
-        ]
-      : [
-          regionDemo("Diyarbakır temperature", "TUR", "TR-21", "T2M"),
-          regionDemo("Konya soil moisture", "TUR", "TR-42", "GWETROOT"),
-          regionDemo("Aswan temperature", "EGY", "EG-ASN", "T2M"),
-          regionDemo("Amazonas rainfall", "BRA", "BR-AM", "PRECTOT"),
-        ];
-  }, [lang, pickCountry, pickAdmin1]);
+    return [
+      regionDemo("Diyarbakır temperature", "TUR", "TR-21", "T2M"),
+      regionDemo("Konya soil moisture", "TUR", "TR-42", "GWETROOT"),
+      regionDemo("Aswan temperature", "EGY", "EG-ASN", "T2M"),
+      regionDemo("Amazonas rainfall", "BRA", "BR-AM", "PRECTOT"),
+    ];
+  }, [pickCountry, pickAdmin1]);
 
   if (fatal) {
     return (
@@ -798,7 +791,7 @@ export default function App() {
           <span>{variable.name[lang]} · {t(lang, "animLegend")}</span>
           {Number.isFinite(animMean) && (
             <em className={animMean >= 0 ? "warm" : "cold"}>
-              {(animMean > 0 ? "+" : "") + (lang === "tr" ? animMean.toFixed(2).replace(".", ",") : animMean.toFixed(2))} {variable.unit}
+              {(animMean > 0 ? "+" : "") + animMean.toFixed(2)} {variable.unit}
             </em>
           )}
         </div>

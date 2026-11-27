@@ -36,7 +36,7 @@ describe("summarize", () => {
   });
 
   it("ignores no-data cells and returns null when nothing is left", () => {
-    const map = fakeMap();
+    const map = fixtureMap();
     const grid = new Uint16Array(N);
     grid[1000] = 3;
     expect(summarize(map, grid, 3)).toBeNull();
