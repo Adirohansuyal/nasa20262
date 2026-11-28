@@ -1,9 +1,9 @@
 {
-  "name": "aeolus-presentation",
+  "name": "earthpulse-x-presentation",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Aeolus presentation (reveal.js) by team Data May Cry, runs on localhost",
+  "description": "EarthPulse-X presentation (reveal.js) by team Blue Marble, runs on localhost",
   "scripts": {
     "dev": "vite --port 5180",
     "build": "vite build",

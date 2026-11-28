@@ -1,10 +1,12 @@
-# Aeolus 🌍🔍
+# EarthPulse-X 🌍🔍
 
-*A project by team Data May Cry*
+*A project by team Blue Marble*
+
+**Team country:** India
 
 **NASA Space Apps Challenge 2026: _Be An Earth System Trend Detective!_**
 
-🌐 **Live site:** <https://aeolusclimate.vercel.app> · **API:** <https://aeolusclimate.vercel.app/#api>
+🌐 **Live site:** <https://earthpulse-x.vercel.app> · **API:** <https://earthpulse-x.vercel.app/#api>
 
 A web tool where the user picks a region of the world and a variable, sees how that variable has changed from 1980 to today, and learns whether the change is **statistically significant**.
 

@@ -1,6 +1,6 @@
-# Aeolus · Presentation
+# EarthPulse-X · Presentation
 
-*Team Data May Cry*
+*Team Blue Marble · India*
 
 A presentation written in code with reveal.js. Works offline too (fonts and libraries are local).
 
@@ -26,24 +26,23 @@ npm run dev        # http://localhost:5180
 - Effects (Aceternity / Amicro style, plain CSS/JS): aurora background, headlines arriving word by word,
   scrolling question cards, bento grid, 3D tilting card, a light that follows the cursor, a frame spinning around the QR.
 - No-animation view: `?static` (for screenshots during rehearsal). Also off in the PDF and with the "reduce motion" setting.
-- Slide 3 embeds the live app (`aeolusclimate.vercel.app`). Without internet, a local copy: `http://localhost:5180/?app=http://localhost:5174`.
+- Slide 3 embeds the live app (`earthpulse-x.vercel.app`). Without internet, a local copy: `http://localhost:5180/?app=http://localhost:5174`.
 - Numbers come from `src/data.js` and `docs/EVIDENCE.md`; no made-up numbers.
 - To get a PDF: `http://localhost:5180/?print-pdf` → Print in the browser → Save as PDF.
 
-## Two versions and the PDFs
+## English presentation and PDF
 
 | File | What | Pages |
 |---|---|---|
-| `index.html` | Turkish live presentation (including the live demo slide) | 8 |
-| `nasa.html` | English version to upload to NASA: same order as the talk, a caption under every image, a link and page number on every page | 7 |
-| `pdf/aeolus-nasa.pdf` | PDF to upload to NASA | 7 |
-| `ANLATIM.md` | Speaker script (slide by slide, ~2:30) and likely questions | – |
-| `pdf/aeolus-sunum.pdf` | PDF of the Turkish presentation (backup; a screenshot instead of the live demo) | 11 |
+| `index.html` | English presentation | 7 |
+| `nasa.html` | English submission deck with captions, links and page numbers | 7 |
+| `pdf/earthpulse-x-nasa.pdf` | PDF to upload to NASA | 7 |
+
 
 To regenerate the PDFs (Chrome/Brave/Edge must be installed):
 
 ```bash
 npm run dev          # in one terminal, http://localhost:5180
 npm run shots        # app screenshots (the app must be running at http://localhost:5174)
-npm run pdf          # pdf/aeolus-sunum.pdf and pdf/aeolus-nasa.pdf
+npm run pdf          # pdf/earthpulse-x-nasa.pdf
 ```

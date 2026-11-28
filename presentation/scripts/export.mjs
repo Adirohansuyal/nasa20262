@@ -4,7 +4,7 @@
  *
  *   npm run shots   app screenshots → public/shots/*.jpg   (needs the app on APP_URL, default http://localhost:5174;
  *                   ONLY=world,answer re-takes just those)
- *   npm run pdf     PDFs → pdf/aeolus-sunum.pdf (11 slides, Turkish) and pdf/aeolus-nasa.pdf (7 pages, English)
+ *   npm run pdf     PDFs → pdf/earthpulse-x-nasa.pdf (English submission deck)
  *                   (needs `npm run dev` running on http://localhost:5180)
  *
  * Written with AI assistance (Claude).
@@ -81,8 +81,7 @@ try {
   } else {
     mkdirSync("pdf", { recursive: true });
     const decks = [
-      { file: "aeolus-sunum.pdf", url: `${DECK}/?print-pdf&static` },
-      { file: "aeolus-nasa.pdf", url: `${DECK}/nasa.html?print-pdf&static` },
+      { file: "earthpulse-x-nasa.pdf", url: `${DECK}/nasa.html?print-pdf&static` },
     ];
     for (const d of decks) {
       const page = await browser.newPage();

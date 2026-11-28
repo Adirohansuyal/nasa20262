@@ -1,5 +1,5 @@
 /**
- * Aeolus presentation (team Data May Cry): reveal.js with speaker notes, climate stripes drawn from the
+ * EarthPulse-X presentation (team Blue Marble): reveal.js with speaker notes, climate stripes drawn from the
  * real world-mean temperature series, a live embed of the app and a QR code to it.
  *
  *   npm run dev            → http://localhost:5180
@@ -108,7 +108,7 @@ if (/[?&]print-pdf\b/.test(location.search)) {
     img.className = "frame-shot";
     f.replaceWith(img);
   });
-  document.querySelectorAll(".frame-note").forEach((n) => (n.innerHTML = n.innerHTML.replace(" · tıklanabilir", "")));
+  document.querySelectorAll(".frame-note").forEach((n) => (n.innerHTML = n.innerHTML.replace(" · clickable", "")));
 }
 document.querySelectorAll("[data-live-label]").forEach((el) => (el.textContent = appUrl.replace(/^https?:\/\//, "")));
 document.querySelectorAll("[data-live-link]").forEach((a) => {

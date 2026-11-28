@@ -1,4 +1,4 @@
-# PLAN: Data May Cry 🌍🔍
+# PLAN: Blue Marble 🌍🔍
 
 > **NASA Space Apps Challenge 2026: _Be An Earth System Trend Detective!_**
 > This file is the record of **approved decisions**. If anything conflicts with the details in the README, **this file wins**.
